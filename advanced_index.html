@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔍 AI-Generated Video Detection System - Advanced</title>
+    <link rel="stylesheet" href="advanced_style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="icon" type="image/png" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAADUlEQVR42mNk+M9QDwADhgGAWjR9awAAAABJRU5ErkJggg==">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo">
+            <h2>🎬 DeepDetect</h2>
+            <p>AI Detection System</p>
+        </div>
+        <nav class="sidebar-nav">
+            <button class="nav-btn active" data-section="dashboard">📊 Dashboard</button>
+            <button class="nav-btn" data-section="upload">📹 Video Analysis</button>
+            <button class="nav-btn" data-section="models">🤖 Models</button>
+            <button class="nav-btn" data-section="history">📋 History</button>
+            <button class="nav-btn" data-section="settings">⚙️ Settings</button>
+        </nav>
+        <div class="team-info">
+            <h4>👥 Team Members</h4>
+            <p>Role 1: Frontend Dev</p>
+            <p>Role 2: Backend Dev</p>
+            <p>Role 3: ML Engineer</p>
+            <p>Role 4: Project Manager</p>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <header class="header">
+            <h1>🔍 AI-Generated Video Detection System</h1>
+            <p>Advanced deep learning framework for detecting synthetic and manipulated video content</p>
+            <div class="header-stats">
+                <div class="stat">
+                    <span class="stat-label">System Status</span>
+                    <span class="stat-value">🟢 Active</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Models Ready</span>
+                    <span class="stat-value">10/10</span>
+                </div>
+                <div class="stat">
+                    <span class="stat-label">Accuracy</span>
+                    <span class="stat-value">97.7%</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- DASHBOARD SECTION -->
+        <section id="dashboard" class="section active">
+            <div class="dashboard-grid">
+                <div class="card big-stat">
+                    <h3>📊 System Analytics</h3>
+                    <div class="analytics-container">
+                        <canvas id="accuracyChart"></canvas>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>🎯 Recent Predictions</h3>
+                    <div id="recentPredictions" class="recent-list">
+                        <p>No predictions yet</p>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>📈 Performance Metrics</h3>
+                    <div class="metrics-grid">
+                        <div class="metric">
+                            <div class="metric-value">97.7%</div>
+                            <div class="metric-label">TSFF-Net</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">96.4%</div>
+                            <div class="metric-label">EfficientNet-B5</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">95.8%</div>
+                            <div class="metric-label">GenConViT</div>
+                        </div>
+                        <div class="metric">
+                            <div class="metric-value">95.8%</div>
+                            <div class="metric-label">ViT</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card">
+                    <h3>📊 Model Comparison</h3>
+                    <div class="analytics-container">
+                        <canvas id="modelChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- VIDEO UPLOAD SECTION -->
+        <section id="upload" class="section">
+            <div class="upload-container">
+                <div class="card upload-card">
+                    <h3>📹 Video Upload & Detection</h3>
+                    <div id="uploadZone" class="upload-zone">
+                        <div class="upload-icon">📁</div>
+                        <p>Drag & drop video files or click to select</p>
+                        <p class="upload-hint">Supported formats: MP4, AVI, MOV, MKV</p>
+                        <button id="selectFile" class="btn btn-primary">Select Video File</button>
+                        <input type="file" id="fileInput" accept="video/*" style="display: none;">
+                    </div>
+                    <div id="uploadStatus" class="upload-status-container"></div>
+                    <div id="progressBar" class="progress-container" style="display: none;">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progressFill"></div>
+                        </div>
+                        <span id="progressText">Processing: 0%</span>
+                    </div>
+                </div>
+
+                <div class="card results-card">
+                    <h3>🎯 Detection Results</h3>
+                    <div id="resultDisplay" class="result-placeholder">
+                        <p>Upload a video to see detection results</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- MODELS SECTION -->
+        <section id="models" class="section">
+            <h2>🤖 AI Models Information</h2>
+            <div class="models-grid">
+                <div class="card model-card">
+                    <h4>TSFF-Net</h4>
+                    <p class="model-type">Spatial + Frequency</p>
+                    <p class="model-accuracy">Accuracy: 97.7%</p>
+                    <p class="model-desc">Temporal and Spatial Fast Fourier Network for deepfake detection</p>
+                </div>
+                <div class="card model-card">
+                    <h4>EfficientNet-B5</h4>
+                    <p class="model-type">CNN</p>
+                    <p class="model-accuracy">Accuracy: 96.4%</p>
+                    <p class="model-desc">Efficient CNN for feature extraction</p>
+                </div>
+                <div class="card model-card">
+                    <h4>GenConViT</h4>
+                    <p class="model-type">Hybrid</p>
+                    <p class="model-accuracy">Accuracy: 95.8%</p>
+                    <p class="model-desc">Generic Convolutional Vision Transformer</p>
+                </div>
+                <div class="card model-card">
+                    <h4>Vision Transformer</h4>
+                    <p class="model-type">Transformer</p>
+                    <p class="model-accuracy">Accuracy: 95.8%</p>
+                    <p class="model-desc">ViT for image classification</p>
+                </div>
+                <div class="card model-card">
+                    <h4>TD-3DCNN</h4>
+                    <p class="model-type">3D CNN</p>
+                    <p class="model-accuracy">Accuracy: 93.2%</p>
+                    <p class="model-desc">Temporal and 3D Convolutional Network</p>
+                </div>
+                <div class="card model-card">
+                    <h4>CNN-LSTM</h4>
+                    <p class="model-type">Hybrid</p>
+                    <p class="model-accuracy">Accuracy: 85.0%</p>
+                    <p class="model-desc">CNN with LSTM for temporal analysis</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- HISTORY SECTION -->
+        <section id="history" class="section">
+            <h2>📋 Prediction History</h2>
+            <div class="history-container">
+                <table class="history-table">
+                    <thead>
+                        <tr>
+                            <th>Timestamp</th>
+                            <th>File Name</th>
+                            <th>Classification</th>
+                            <th>Confidence</th>
+                            <th>Model Used</th>
+                        </tr>
+                    </thead>
+                    <tbody id="historyTable">
+                        <tr>
+                            <td colspan="5" style="text-align: center;">No history yet</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- SETTINGS SECTION -->
+        <section id="settings" class="section">
+            <h2>⚙️ Settings & Configuration</h2>
+            <div class="settings-container">
+                <div class="card">
+                    <h3>Detection Settings</h3>
+                    <div class="setting-item">
+                        <label>Confidence Threshold</label>
+                        <input type="range" id="confidenceThreshold" min="0.5" max="0.99" step="0.01" value="0.7">
+                        <span id="thresholdValue">70%</span>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>Advanced Options</h3>
+                    <div class="setting-item">
+                        <label>
+                            <input type="checkbox" id="enableLogging"> Enable Detailed Logging
+                        </label>
+                    </div>
+                    <div class="setting-item">
+                        <label>
+                            <input type="checkbox" id="enableNotifications"> Enable Notifications
+                        </label>
+                    </div>
+                </div>
+                <div class="card">
+                    <h3>About System</h3>
+                    <p>Version: 2.0.0 Advanced</p>
+                    <p>Team Size: 4 Members</p>
+                    <p>Status: Production Ready</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2025 AI Video Detection System | Built with ❤️ by 4-Member Team</p>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="backend_complete.js"></script>
+</body>
+</html>
